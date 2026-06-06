@@ -1,0 +1,11 @@
+*.pch
+*.gch
+*.pchi
+
+*.obj
+*.exe
+*.ilk
+*.pdb
+Debug/
+Release/
+.vs/
